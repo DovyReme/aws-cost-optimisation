@@ -4,5 +4,3 @@ You pay for:
 - GigaBites/Seconds
 
 Note: More memory you assign, more compute you get.
-
-01:20
